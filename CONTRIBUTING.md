@@ -1,9 +1,11 @@
 # Contributing to Runix Lab's public resources
 
-For profile or embodied-guide corrections, open an issue here. For AI4S course
-content or labs, use the [course issue tracker](https://github.com/Runix-lab/ai4s-for-programmers/issues).
+For [organization profile](profile/README.md) or [open learning](learning/README.md)
+corrections, open an issue here. For AI4S course content or labs, use the
+[course issue tracker](https://github.com/Runix-lab/ai4s-for-programmers/issues).
 For filesystem code, follow [Runix FS contribution guidance](https://github.com/Runix-lab/runix-fs/blob/main/CONTRIBUTING.md)
-and its development specifications.
+and its development specifications. For open LLM gateway benchmark probes or
+methodology, use [llm-gateway-bench](https://github.com/cuihuan/llm-gateway-bench/issues).
 
 Useful reports include the affected section/URL, what you observed, a primary
 source supporting the correction, and a small runnable reproduction when relevant.

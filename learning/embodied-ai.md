@@ -123,9 +123,34 @@ IDs so another person can examine the same records.
   inspect how a dummy dataset is converted before adapting real records. Running
   that external project requires its own dependencies; the inline exercise above
   is intentionally independent of them.
+- [MCAP container format](https://mcap.dev/) and [LeRobot dataset format](https://github.com/huggingface/lerobot):
+  inspect how timestamped multi-topic robotics logs and modern episode bundles
+  record sensor streams, metadata and episodes. Both are external open-source
+  projects with their own licenses, not Runix products.
 
 Read original dataset licenses before downloading, adapting or redistributing
 third-party data. Linking a resource does not grant rights to its contents.
+
+## Related Runix learning and engineering reading
+
+- **Open learning**: return to the [Runix Lab open learning index](README.md) or
+  explore the sibling free course [AI4S for Programmers](https://ai4s.runixcloud.io)
+  ([English overview](https://ai4s.runixcloud.io/en/) ·
+  [course repository](https://github.com/Runix-lab/ai4s-for-programmers)), which
+  applies primary-key reconciliation, cross-source checks and assertion-based QC
+  to antibody and protein records (text CC BY-SA 4.0, code MIT).
+- **Engineering notes and domain specification** (free to read on `runixcloud.io`;
+  commercial data preparation is separate from this CC BY 4.0 guide):
+  - [Embodied AI data specification](https://runixcloud.io/embodied-ai-data) — how
+    Runix Data specifies ROS 2 bag and MCAP ingestion, single-clock alignment,
+    per-episode URDF calibration, failure labelling and session/scene splits.
+  - [Split by source, not by row](https://runixcloud.io/blog/split-by-source-not-by-row) —
+    why row splits leak near-duplicates across evaluation boundaries and how to
+    split by session, document or entity.
+  - [Training data provenance and licence](https://runixcloud.io/blog/training-data-provenance-and-licence)
+    ([glossary: data provenance](https://runixcloud.io/glossary#data-provenance))
+    and [What a data quality report should contain](https://runixcloud.io/blog/what-a-data-quality-report-should-contain) —
+    what per-record provenance and exclusion reporting look like in practice.
 
 ## Reuse and corrections
 

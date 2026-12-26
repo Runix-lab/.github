@@ -1,7 +1,9 @@
 # Public organization profile contract
 
-The public profile at `profile/README.md` represents Runix Lab, operated by
-Runix AI Inc. Align product names and status with https://runixcloud.io.
+The public profile at `profile/README.md` represents Runix Lab, operated through
+two independent legal entities: Runix AI Inc (Wyoming, United States, Company No.
+`2026-002036618`) and Runix Cloud Limited (Hong Kong, BRN `81929192`). Align
+product names, entity facts and lifecycle status with https://runixcloud.io.
 
 - Lead with free learning resources and inspectable public repositories.
 - Never link private repositories or publish internal operations as open source.
